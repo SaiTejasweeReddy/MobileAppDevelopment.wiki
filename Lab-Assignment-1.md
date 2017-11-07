@@ -1,6 +1,6 @@
 This is a wiki page for Lab Assignment 1.
 
-The name of my application is "SignIn/SignUp".  
+The name of my application is "**SignIn/SignUp**".  
 Following are the screenshots of my app functioning.  
 
 ## Login Screen
